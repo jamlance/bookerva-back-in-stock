@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <defs>
+    <linearGradient id="lg-back-in-stock" x1="32" y1="3" x2="32" y2="61" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#lg-back-in-stock)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="#fff" opacity=".08"/>
+  <path fill="#fff" d="M32 16c-6 0-10 4.2-10 10v6l-3 5c-.8 1.4.2 3 1.8 3h22.4c1.6 0 2.6-1.6 1.8-3l-3-5v-6c0-5.8-4-10-10-10z"/><path fill="#fff" d="M28 44a4 4 0 0 0 8 0h-8z"/>
+</svg>

@@ -1,0 +1,45 @@
+@import "@inkress/apps-core/styles.css";
+
+/* Back in Stock — watch cards with public links. */
+
+.bs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.bs-card { padding: 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); box-shadow: var(--e1); }
+.bs-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.bs-link { display: flex; gap: 6px; margin-bottom: 12px; }
+.bs-link-input { font-size: 0.75rem; height: 32px; color: var(--ink-soft); }
+.bs-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.bs-open { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--line-strong); border-radius: 7px; color: var(--ink-soft); }
+.bs-open:hover { background: var(--panel); }
+
+.bs-card-titlewrap { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.bs-card-titlewrap strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bs-thumb { width: 34px; height: 34px; border-radius: 8px; background-size: cover; background-position: center; flex: 0 0 auto; background-color: var(--panel); border: 1px solid var(--line); }
+.bs-thumb.is-empty { background: var(--panel); }
+.bs-meta { font-size: 0.78rem; margin-bottom: 10px; }
+.bs-auto { display: flex; align-items: center; gap: 7px; font-size: 0.82rem; color: var(--ink-soft); margin-bottom: 10px; cursor: pointer; }
+.bs-auto input { width: auto; height: auto; }
+.bs-warn { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding: 10px 12px; border-radius: 9px; background: var(--warn-wash); color: oklch(0.5 0.12 70); font-size: 0.8125rem; }
+
+.bs-demand { display: flex; flex-direction: column; gap: 4px; }
+.bs-demand-row { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.bs-demand-row:last-child { border-bottom: none; }
+
+.bs-toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.bs-search { min-width: 160px; }
+.bs-prodlist { display: flex; flex-direction: column; gap: 8px; }
+.bs-prod { border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.bs-prod-head { display: flex; align-items: center; gap: 12px; padding: 10px 12px; }
+.bs-prod-info { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.bs-prod-info strong { display: block; }
+.bs-prod-head > :nth-child(2) { margin-left: auto; }
+.bs-variants { border-top: 1px solid var(--line); background: var(--panel); }
+.bs-variant { display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 52px; font-size: 0.875rem; border-bottom: 1px solid var(--line); }
+.bs-variant:last-child { border-bottom: none; }
+.bs-variant > :first-child { flex: 1; }
+
+.bs-form { display: flex; flex-direction: column; gap: 12px; }
+.bs-field { display: flex; flex-direction: column; gap: 5px; }
+.bs-field-color input[type="color"] { width: 56px; height: 38px; padding: 2px; border-radius: 8px; cursor: pointer; }
+.bs-check { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; color: var(--ink-soft); cursor: pointer; }
+.bs-check input { width: auto; height: auto; }
+.bs-channels { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
